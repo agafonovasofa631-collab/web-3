@@ -16,7 +16,7 @@
 ---
 
 ## Ссылка на Git-репозиторий
-[https://github.com/serafima2007k-code/web-app.git](https://github.com/serafima2007k-code/web-app.git)
+https://github.com/agafonovasofa631-collab/web-3.git
 
 ## Цель работы
 Научиться выводить данные из модели в браузер с помощью шаблонов, освоить работу с админкой Django, настроить отображение модели в админке.
